@@ -7,3 +7,5 @@
 Исходник статьи находится в article.tex, литература в references.tex, рисунок в файле fig3_velocity.png. Workflow Build собирает PDF из актуальных исходников и публикует его как артефакт.
 
 Оформление основано на [шаблоне НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex).
+
+Для локальной сборки запустите `tectonic article.tex` из корня репозитория.
