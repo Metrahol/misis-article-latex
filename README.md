@@ -9,3 +9,5 @@
 Оформление основано на [шаблоне НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex).
 
 Для локальной сборки запустите `tectonic article.tex` из корня репозитория.
+
+[Расширенная версия статьи (Word)](article_extended.docx) · [Пример датасета и описание](example/DATASET.md)
