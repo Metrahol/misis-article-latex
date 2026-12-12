@@ -4,7 +4,9 @@
 
 [Открыть PDF](article.pdf) · [Посмотреть сборки GitHub Actions](https://github.com/Metrahol/misis-article-latex/actions)
 
-Исходник статьи находится в article.tex, литература в references.tex, рисунок в файле fig3_velocity.png. Workflow Build собирает PDF из актуальных исходников и публикует его как артефакт.
+[Скачать все 31 видео и таблицы (ZIP, 778 МБ)](https://github.com/Metrahol/misis-article-latex/releases/download/data-v1/squats31.zip) · [Описание набора и таблицы](dataset/)
+
+Исходник статьи находится в article.tex, литература в references.tex, рисунки в файлах fig3_velocity.png и fig_pose_example.jpg. Workflow Build собирает PDF из актуальных исходников и публикует его как артефакт.
 
 Оформление основано на [шаблоне НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex).
 
